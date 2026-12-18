@@ -86,11 +86,27 @@ h1::before {
 
 .film-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.film-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 16px;
+  border-radius: 18px;
+}
+
+.film-card:hover {
+  background-color: #ff99b3;
+  transform: translateY(-4px);
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .film-card,

@@ -4,9 +4,10 @@ import './App.css'
 export default function App() {
 
   const filmesTemporarios = [
-    { id: 1, titulo: 'Filme 1', descricao: 'Descrição do Filme 1' },
-    { id: 2, titulo: 'Filme 2', descricao: 'Descrição do Filme 2' },
-    { id: 3, titulo: 'Filme 3', descricao: 'Descrição do Filme 3' },
+    { id: 1, titulo: 'Filme 1', descricao: 'Descrição do Filme 1', nota: 8 },
+    { id: 2, titulo: 'Filme 2', descricao: 'Descrição do Filme 2', nota: 7 },
+    { id: 3, titulo: 'Filme 3', descricao: 'Descrição do Filme 3', nota: 9 },
+    { id: 4, titulo: 'Filme 4', descricao: 'Descrição do Filme 4', nota: 6 },
   ];
 
   const [termoBusca, setTermoBusca] = useState('');
@@ -44,7 +45,7 @@ export default function App() {
               {filmesFiltrados.map(filme => (
                 <li className="film-card" key={filme.id}>
                   <h2>{filme.titulo}</h2>
-                  <p>{filme.descricao}</p>
+                  <p>{filme.nota}/10</p>
                 </li>
               ))}
             </ul>
