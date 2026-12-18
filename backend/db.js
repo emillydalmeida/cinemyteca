@@ -10,8 +10,14 @@ db.exec(`
     genero TEXT NOT NULL,
     sinopse TEXT NOT NULL,
     imagem TEXT NOT NULL,
+    anotacao TEXT NOT NULL,
     nota REAL NOT NULL
   )
 `);
+
+const colunasFilmes = db.prepare('PRAGMA table_info(filmes)').all();
+if (!colunasFilmes.some(coluna => coluna.name === 'anotacao')) {
+  db.exec("ALTER TABLE filmes ADD COLUMN anotacao TEXT NOT NULL DEFAULT ''");
+}
 
 export default db;

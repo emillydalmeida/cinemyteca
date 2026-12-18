@@ -1,0 +1,9 @@
+coisas que preciso fazer
+
+-backend (NEM SE FALA)
+    tudo
+
+-frontend 
+    ao clicar no filme deve abrir um modal com as informações, um botão de deletar, e um de editar
+    adicionar o mouse personalizado e as sparkles caindo dele 
+    implementar o modal de adicionar filmes
