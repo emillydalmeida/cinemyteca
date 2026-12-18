@@ -4,16 +4,27 @@ body {
   font-family: 'DM Sans', sans-serif;
 }
 
+button {
+  background-color: #ffb3ccb2;
+  display: inline-block;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin: 10px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: 2px solid #ffffff;
+}
+
+button:hover {
+  background-color: #ff99b3;
+}
+
 header {
   color: #fff;
   padding: 10px;
   text-align: center;
-}
-
-.background {
-  min-height: 100vh;
-  background-image: url('./assets/background.gif');
-  background-repeat: repeat;
 }
 
 h1 {
@@ -32,12 +43,89 @@ h1::before {
   inset: 0;
   z-index: -1;
   background: #ffb3ccb2; 
-  filter: blur(20px);
+  filter: blur(15px);
 }
 
-.divider {
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-expand {
+  margin: 10px 0;
+}
+
+.search-expand input {
+  background-color: #ffb3ccb2;
+  width: 160px;
+  padding: 8px 14px;
+  border: 2px solid #ffffff;
+  border-radius: 100px;
+  transition: width 0.28s ease, border-color 0.2s;
+}
+
+.search-expand input:focus {
+  width: 280px;
+  border-color: #0f172a;
+}
+
+.search-expand input::placeholder {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.search-expand input:hover {
+  background-color: #ff99b3;
+}
+
+.results {
+  width: min(90%, 720px);
+  margin: 24px auto;
+}
+
+.film-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.film-card,
+.empty-results {
+  color: #fff;
+  background-color: #ffb3ccb2;
+  border: 2px solid #fff;
+  border-radius: 18px;
+  padding: 16px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.film-card h2,
+.film-card p,
+.empty-results {
+  margin: 0;
+}
+
+.film-card p {
+  margin-top: 8px;
+}
+
+.empty-results {
+  text-align: center;
+}
+
+.background {
+  min-height: 100vh;
+  background-image: url('./assets/background.gif');
+  background-repeat: repeat;
+}
+
+.bunny-png {
   display: block;
-  width: 100px;
+  width: 70px;
   height: auto;
   margin: 0;
 }
